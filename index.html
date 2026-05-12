@@ -1,0 +1,449 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Privacy Policy — Unstuck</title>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #f9f7f4;
+    --surface: #ffffff;
+    --text: #1a1a1a;
+    --muted: #6b6b6b;
+    --accent: #2a5caa;
+    --border: #e4e0da;
+    --tag-bg: #eef2fb;
+    --tag-text: #1e46a0;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: 'DM Sans', sans-serif;
+    font-weight: 300;
+    font-size: 16px;
+    line-height: 1.8;
+  }
+  header {
+    background: var(--surface);
+    border-bottom: 1px solid var(--border);
+    padding: 2rem 0;
+    text-align: center;
+  }
+  header .app-name {
+    font-family: 'DM Serif Display', serif;
+    font-size: 2rem;
+    color: var(--accent);
+    letter-spacing: -0.5px;
+  }
+  header .page-title {
+    font-size: 0.85rem;
+    font-weight: 500;
+    color: var(--muted);
+    text-transform: uppercase;
+    letter-spacing: 0.12em;
+    margin-top: 4px;
+  }
+  .container {
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 3rem 2rem 6rem;
+  }
+  .meta {
+    display: inline-block;
+    background: var(--tag-bg);
+    color: var(--tag-text);
+    font-size: 0.8rem;
+    font-weight: 500;
+    padding: 4px 12px;
+    border-radius: 20px;
+    margin-bottom: 2.5rem;
+  }
+  .intro {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-left: 4px solid var(--accent);
+    border-radius: 0 8px 8px 0;
+    padding: 1.5rem 1.75rem;
+    margin-bottom: 3rem;
+    font-size: 0.95rem;
+    color: #333;
+  }
+  .intro p + p { margin-top: 0.75rem; }
+  .summary-box {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 2rem;
+    margin-bottom: 3rem;
+  }
+  .summary-box h2 {
+    font-family: 'DM Serif Display', serif;
+    font-size: 1.25rem;
+    margin-bottom: 1.25rem;
+    color: var(--text);
+  }
+  .summary-item {
+    padding: 0.9rem 0;
+    border-bottom: 1px solid var(--border);
+    font-size: 0.9rem;
+  }
+  .summary-item:last-child { border-bottom: none; }
+  .summary-item strong {
+    display: block;
+    font-weight: 500;
+    color: var(--text);
+    margin-bottom: 2px;
+  }
+  .summary-item span { color: var(--muted); }
+  .toc {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 2rem;
+    margin-bottom: 3.5rem;
+  }
+  .toc h2 {
+    font-family: 'DM Serif Display', serif;
+    font-size: 1.1rem;
+    margin-bottom: 1rem;
+    color: var(--muted);
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    font-size: 0.8rem;
+    font-family: 'DM Sans', sans-serif;
+    font-weight: 500;
+  }
+  .toc ol {
+    padding-left: 1.25rem;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0.3rem 1.5rem;
+  }
+  .toc ol li { font-size: 0.875rem; }
+  .toc a { color: var(--accent); text-decoration: none; }
+  .toc a:hover { text-decoration: underline; }
+  @media (max-width: 500px) { .toc ol { grid-template-columns: 1fr; } }
+  section {
+    margin-bottom: 3rem;
+    scroll-margin-top: 2rem;
+  }
+  section h2 {
+    font-family: 'DM Serif Display', serif;
+    font-size: 1.4rem;
+    color: var(--text);
+    margin-bottom: 1rem;
+    padding-bottom: 0.6rem;
+    border-bottom: 1px solid var(--border);
+  }
+  section p { margin-bottom: 1rem; font-size: 0.95rem; color: #333; }
+  section ul, section ol {
+    padding-left: 1.5rem;
+    margin-bottom: 1rem;
+  }
+  section li { font-size: 0.95rem; color: #333; margin-bottom: 0.4rem; }
+  .in-short {
+    font-size: 0.85rem;
+    font-weight: 500;
+    color: var(--accent);
+    background: var(--tag-bg);
+    border-radius: 4px;
+    padding: 6px 10px;
+    display: inline-block;
+    margin-bottom: 0.9rem;
+  }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.875rem;
+    margin: 1.25rem 0;
+  }
+  th {
+    background: #f0f0ed;
+    text-align: left;
+    padding: 10px 12px;
+    font-weight: 500;
+    border: 1px solid var(--border);
+    color: var(--text);
+  }
+  td {
+    padding: 9px 12px;
+    border: 1px solid var(--border);
+    vertical-align: top;
+    color: #444;
+  }
+  tr:nth-child(even) td { background: #fafaf8; }
+  .badge-no {
+    display: inline-block;
+    background: #f0f0ed;
+    color: #888;
+    font-size: 0.75rem;
+    padding: 2px 8px;
+    border-radius: 10px;
+    font-weight: 500;
+  }
+  .badge-yes {
+    display: inline-block;
+    background: #e6f0e8;
+    color: #2d7a3a;
+    font-size: 0.75rem;
+    padding: 2px 8px;
+    border-radius: 10px;
+    font-weight: 500;
+  }
+  a { color: var(--accent); }
+  footer {
+    text-align: center;
+    padding: 2.5rem 1rem;
+    border-top: 1px solid var(--border);
+    font-size: 0.85rem;
+    color: var(--muted);
+    background: var(--surface);
+  }
+  footer strong { color: var(--text); font-weight: 500; }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="app-name">Unstuck</div>
+  <div class="page-title">Privacy Policy</div>
+</header>
+
+<div class="container">
+
+  <div class="meta">Last updated January 05, 2026</div>
+
+  <div class="intro">
+    <p>This Privacy Notice for <strong>Unstuck</strong> ("we," "us," or "our") describes how and why we might access, collect, store, use, and/or share ("process") your personal information when you use our services ("Services"), including when you:</p>
+    <p>Download and use our mobile application (<strong>Unstuck</strong>), or any other application of ours that links to this Privacy Notice, or engage with us in other related ways, including any marketing or events.</p>
+    <p><strong>Questions or concerns?</strong> Reading this Privacy Notice will help you understand your privacy rights and choices. If you do not agree with our policies and practices, please do not use our Services. Contact us at <a href="mailto:unstuckhelp2026@gmail.com">unstuckhelp2026@gmail.com</a>.</p>
+  </div>
+
+  <div class="summary-box">
+    <h2>Summary of Key Points</h2>
+    <div class="summary-item">
+      <strong>What personal information do we process?</strong>
+      <span>We may process personal information depending on how you interact with us and the Services, the choices you make, and the products and features you use.</span>
+    </div>
+    <div class="summary-item">
+      <strong>Do we process any sensitive personal information?</strong>
+      <span>No. We do not process sensitive personal information.</span>
+    </div>
+    <div class="summary-item">
+      <strong>Do we collect any information from third parties?</strong>
+      <span>No. We do not collect any information from third parties.</span>
+    </div>
+    <div class="summary-item">
+      <strong>How do we process your information?</strong>
+      <span>To provide, improve, and administer our Services, communicate with you, for security and fraud prevention, and to comply with law.</span>
+    </div>
+    <div class="summary-item">
+      <strong>What are your rights?</strong>
+      <span>Depending on your location, you may have certain rights regarding your personal information. See the full notice below.</span>
+    </div>
+    <div class="summary-item">
+      <strong>How do you exercise your rights?</strong>
+      <span>By submitting a data subject access request or contacting us at <a href="mailto:unstuckhelp2026@gmail.com">unstuckhelp2026@gmail.com</a>.</span>
+    </div>
+  </div>
+
+  <div class="toc">
+    <h2>Table of Contents</h2>
+    <ol>
+      <li><a href="#s1">What Information Do We Collect?</a></li>
+      <li><a href="#s2">How Do We Process Your Information?</a></li>
+      <li><a href="#s3">Legal Bases for Processing</a></li>
+      <li><a href="#s4">When and With Whom Do We Share?</a></li>
+      <li><a href="#s5">AI-Based Products</a></li>
+      <li><a href="#s6">How Long Do We Keep Info?</a></li>
+      <li><a href="#s7">Your Privacy Rights</a></li>
+      <li><a href="#s8">Do-Not-Track Features</a></li>
+      <li><a href="#s9">US Residents' Rights</a></li>
+      <li><a href="#s10">Other Regions</a></li>
+      <li><a href="#s11">Updates to This Notice</a></li>
+      <li><a href="#s12">How to Contact Us</a></li>
+      <li><a href="#s13">Review, Update, or Delete Data</a></li>
+    </ol>
+  </div>
+
+  <section id="s1">
+    <h2>1. What Information Do We Collect?</h2>
+    <div class="in-short">In Short: We collect personal information that you provide to us.</div>
+    <p>We collect personal information that you voluntarily provide to us when you express an interest in obtaining information about us or our products and Services, when you participate in activities on the Services, or otherwise when you contact us.</p>
+    <p><strong>Sensitive Information.</strong> We do not process sensitive information.</p>
+    <p>All personal information that you provide to us must be true, complete, and accurate, and you must notify us of any changes to such personal information.</p>
+  </section>
+
+  <section id="s2">
+    <h2>2. How Do We Process Your Information?</h2>
+    <div class="in-short">In Short: We process your information to provide and improve our Services, communicate with you, for security, and to comply with law.</div>
+    <p>We process your personal information for a variety of reasons, depending on how you interact with our Services, including:</p>
+    <ul>
+      <li><strong>To deliver services to the user.</strong> We may process your information to provide you with the requested service.</li>
+      <li><strong>To comply with our legal obligations.</strong> We may process your information to comply with legal obligations, respond to legal requests, and exercise, establish, or defend our legal rights.</li>
+    </ul>
+  </section>
+
+  <section id="s3">
+    <h2>3. What Legal Bases Do We Rely On to Process Your Information?</h2>
+    <div class="in-short">In Short: We only process your personal information when we have a valid legal reason to do so.</div>
+    <p>If you are located in Canada, this section applies to you. We may process your information if you have given us specific permission (express consent) or where permission can be inferred (implied consent). You can withdraw your consent at any time.</p>
+    <p>In some exceptional cases, we may be legally permitted to process your information without your consent, including:</p>
+    <ul>
+      <li>If collection is clearly in the interests of an individual and consent cannot be obtained in a timely way</li>
+      <li>For investigations and fraud detection and prevention</li>
+      <li>For business transactions provided certain conditions are met</li>
+      <li>For identifying injured, ill, or deceased persons and communicating with next of kin</li>
+      <li>If we have reasonable grounds to believe an individual has been, is, or may be a victim of financial abuse</li>
+      <li>If disclosure is required to comply with a subpoena, warrant, court order, or rules of the court</li>
+      <li>If the information is publicly available and specified by the regulations</li>
+      <li>We may disclose de-identified information for approved research or statistics projects, subject to ethics oversight and confidentiality commitments</li>
+    </ul>
+  </section>
+
+  <section id="s4">
+    <h2>4. When and With Whom Do We Share Your Personal Information?</h2>
+    <div class="in-short">In Short: We may share information in specific situations described in this section.</div>
+    <ul>
+      <li><strong>Business Transfers.</strong> We may share or transfer your information in connection with, or during negotiations of, any merger, sale of company assets, financing, or acquisition of all or a portion of our business to another company.</li>
+      <li><strong>Offer Wall.</strong> Our application(s) may display a third-party hosted "offer wall." Such an offer wall allows third-party advertisers to offer virtual currency, gifts, or other items to users in return for the acceptance and completion of an advertisement offer. When you click on an offer wall, you will be brought to an external website. A unique identifier, such as your user ID, will be shared with the offer wall provider to prevent fraud and properly credit your account.</li>
+    </ul>
+  </section>
+
+  <section id="s5">
+    <h2>5. Do We Offer Artificial Intelligence-Based Products?</h2>
+    <div class="in-short">In Short: Yes, we offer products, features, or tools powered by artificial intelligence.</div>
+    <p>As part of our Services, we offer products, features, or tools powered by artificial intelligence, machine learning, or similar technologies (collectively, "AI Products"). These tools are designed to enhance your experience.</p>
+    <p><strong>Use of AI Technologies.</strong> We provide the AI Products through third-party service providers ("AI Service Providers"), including OpenAI. Your input, output, and personal information will be shared with and processed by these AI Service Providers. You must not use the AI Products in any way that violates the terms or policies of any AI Service Provider.</p>
+    <p><strong>Our AI Products</strong> are designed for the following functions:</p>
+    <ul>
+      <li>Image analysis</li>
+    </ul>
+    <p>All personal information processed using our AI Products is handled in line with this Privacy Notice and our agreements with third parties, ensuring high security and safeguards throughout the process.</p>
+  </section>
+
+  <section id="s6">
+    <h2>6. How Long Do We Keep Your Information?</h2>
+    <div class="in-short">In Short: We keep your information for as long as necessary to fulfill the purposes outlined in this notice.</div>
+    <p>We will only keep your personal information for as long as it is necessary for the purposes set out in this Privacy Notice, unless a longer retention period is required or permitted by law (such as tax, accounting, or other legal requirements).</p>
+    <p>When we have no ongoing legitimate business need to process your personal information, we will either delete or anonymize such information, or securely store it and isolate it from any further processing until deletion is possible.</p>
+  </section>
+
+  <section id="s7">
+    <h2>7. What Are Your Privacy Rights?</h2>
+    <div class="in-short">In Short: Depending on your location, you have rights that allow you greater access to and control over your personal information.</div>
+    <p>In some regions (like Canada), you have certain rights under applicable data protection laws. These may include the right to:</p>
+    <ul>
+      <li>Request access and obtain a copy of your personal information</li>
+      <li>Request rectification or erasure</li>
+      <li>Restrict the processing of your personal information</li>
+      <li>Data portability (if applicable)</li>
+      <li>Not be subject to automated decision-making</li>
+    </ul>
+    <p><strong>Withdrawing your consent:</strong> You have the right to withdraw your consent at any time by contacting us using the details in Section 12 below. This will not affect the lawfulness of processing before its withdrawal.</p>
+    <p>If you have questions or comments about your privacy rights, you may email us at <a href="mailto:unstuckhelp2026@gmail.com">unstuckhelp2026@gmail.com</a>.</p>
+  </section>
+
+  <section id="s8">
+    <h2>8. Controls for Do-Not-Track Features</h2>
+    <p>Most web browsers and some mobile operating systems include a Do-Not-Track ("DNT") feature you can activate to signal your privacy preference not to have data about your online browsing activities monitored and collected. At this stage, no uniform technology standard for recognizing and implementing DNT signals has been finalized. As such, we do not currently respond to DNT browser signals or any other mechanism that automatically communicates your choice not to be tracked online.</p>
+    <p>California law requires us to let you know how we respond to web browser DNT signals. Because there currently is not an industry or legal standard for recognizing or honoring DNT signals, we do not respond to them at this time.</p>
+  </section>
+
+  <section id="s9">
+    <h2>9. Do United States Residents Have Specific Privacy Rights?</h2>
+    <div class="in-short">In Short: Yes, if you are a resident of certain US states you may have additional rights.</div>
+    <p>If you are a resident of California, Colorado, Connecticut, Delaware, Florida, Indiana, Iowa, Kentucky, Maryland, Minnesota, Montana, Nebraska, New Hampshire, New Jersey, Oregon, Rhode Island, Tennessee, Texas, Utah, or Virginia, you may have the right to request access to and receive details about the personal information we maintain about you, correct inaccuracies, get a copy of, or delete your personal information.</p>
+
+    <h3 style="font-size:1rem;font-weight:500;margin:1.5rem 0 0.75rem;">Categories of Personal Information We Collect</h3>
+    <table>
+      <thead>
+        <tr><th>Category</th><th>Examples</th><th>Collected</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>A. Identifiers</td><td>Name, email address, IP address, account name</td><td><span class="badge-no">No</span></td></tr>
+        <tr><td>B. Personal info (CA Customer Records)</td><td>Name, contact info, education, employment, financial info</td><td><span class="badge-no">No</span></td></tr>
+        <tr><td>C. Protected classification characteristics</td><td>Gender, age, race, ethnicity, marital status</td><td><span class="badge-no">No</span></td></tr>
+        <tr><td>D. Commercial information</td><td>Transaction info, purchase history, payment info</td><td><span class="badge-no">No</span></td></tr>
+        <tr><td>E. Biometric information</td><td>Fingerprints and voiceprints</td><td><span class="badge-no">No</span></td></tr>
+        <tr><td>F. Internet or network activity</td><td>Browsing history, online behavior, ad interactions</td><td><span class="badge-no">No</span></td></tr>
+        <tr><td>G. Geolocation data</td><td>Device location</td><td><span class="badge-no">No</span></td></tr>
+        <tr><td>H. Audio, electronic, sensory info</td><td>Images, audio, video or call recordings</td><td><span class="badge-no">No</span></td></tr>
+        <tr><td>I. Professional or employment-related info</td><td>Job title, work history, professional qualifications</td><td><span class="badge-no">No</span></td></tr>
+        <tr><td>J. Education information</td><td>Student records and directory information</td><td><span class="badge-no">No</span></td></tr>
+        <tr><td>K. Inferences from personal information</td><td>Profiles or summaries about individual preferences</td><td><span class="badge-yes">Yes</span></td></tr>
+        <tr><td>L. Sensitive personal information</td><td>—</td><td><span class="badge-no">No</span></td></tr>
+      </tbody>
+    </table>
+    <p>We will use and retain Category K information for as long as the user has an account with us.</p>
+    <p>We have not disclosed, sold, or shared any personal information to third parties for a business or commercial purpose in the preceding twelve (12) months. We will not sell or share personal information in the future belonging to website visitors, users, and other consumers.</p>
+
+    <h3 style="font-size:1rem;font-weight:500;margin:1.5rem 0 0.75rem;">Your Rights</h3>
+    <ul>
+      <li>Right to know whether or not we are processing your personal data</li>
+      <li>Right to access your personal data</li>
+      <li>Right to correct inaccuracies in your personal data</li>
+      <li>Right to request the deletion of your personal data</li>
+      <li>Right to obtain a copy of the personal data you previously shared with us</li>
+      <li>Right to non-discrimination for exercising your rights</li>
+      <li>Right to opt out of the processing of your personal data if used for targeted advertising, sale of personal data, or profiling</li>
+    </ul>
+
+    <h3 style="font-size:1rem;font-weight:500;margin:1.5rem 0 0.75rem;">How to Exercise Your Rights</h3>
+    <p>To exercise these rights, you can contact us by submitting a data subject access request or by emailing us at <a href="mailto:unstuckhelp2026@gmail.com">unstuckhelp2026@gmail.com</a>.</p>
+
+    <h3 style="font-size:1rem;font-weight:500;margin:1.5rem 0 0.75rem;">Appeals</h3>
+    <p>Under certain US state data protection laws, if we decline to take action regarding your request, you may appeal our decision by emailing us at <a href="mailto:unstuckhelp2026@gmail.com">unstuckhelp2026@gmail.com</a>. If your appeal is denied, you may submit a complaint to your state attorney general.</p>
+
+    <h3 style="font-size:1rem;font-weight:500;margin:1.5rem 0 0.75rem;">California "Shine The Light" Law</h3>
+    <p>California residents may request and obtain from us, once a year and free of charge, information about categories of personal information (if any) we disclosed to third parties for direct marketing purposes. To make such a request, please contact us using the details in Section 12.</p>
+  </section>
+
+  <section id="s10">
+    <h2>10. Do Other Regions Have Specific Privacy Rights?</h2>
+    <div class="in-short">In Short: You may have additional rights based on the country you reside in.</div>
+
+    <h3 style="font-size:1rem;font-weight:500;margin:1.5rem 0 0.75rem;">Australia and New Zealand</h3>
+    <p>We collect and process your personal information under the obligations and conditions set by Australia's Privacy Act 1988 and New Zealand's Privacy Act 2020. You have the right to request access to or correction of your personal information at any time by contacting us using the details in Section 13.</p>
+    <p>If you believe we are unlawfully processing your personal information, you have the right to submit a complaint to the Office of the Australian Information Commissioner or the Office of New Zealand Privacy Commissioner.</p>
+
+    <h3 style="font-size:1rem;font-weight:500;margin:1.5rem 0 0.75rem;">Republic of South Africa</h3>
+    <p>You have the right to request access to or correction of your personal information at any time. If you are unsatisfied with how we address any complaint, you can contact:</p>
+    <p><strong>The Information Regulator (South Africa)</strong><br>
+    General enquiries: <a href="mailto:enquiries@inforegulator.org.za">enquiries@inforegulator.org.za</a><br>
+    Complaints: <a href="mailto:PAIAComplaints@inforegulator.org.za">PAIAComplaints@inforegulator.org.za</a> &amp; <a href="mailto:POPIAComplaints@inforegulator.org.za">POPIAComplaints@inforegulator.org.za</a></p>
+  </section>
+
+  <section id="s11">
+    <h2>11. Do We Make Updates to This Notice?</h2>
+    <div class="in-short">In Short: Yes, we will update this notice as necessary to stay compliant with relevant laws.</div>
+    <p>We may update this Privacy Notice from time to time. The updated version will be indicated by an updated date at the top of this Privacy Notice. If we make material changes, we may notify you either by prominently posting a notice or by directly sending you a notification. We encourage you to review this Privacy Notice frequently.</p>
+  </section>
+
+  <section id="s12">
+    <h2>12. How Can You Contact Us About This Notice?</h2>
+    <p>If you have questions or comments about this notice, you may email us at <a href="mailto:unstuckhelp2026@gmail.com">unstuckhelp2026@gmail.com</a> or contact us by post at:</p>
+    <p style="margin-top:0.75rem;padding:1rem 1.25rem;background:#f4f2ef;border-radius:8px;font-style:normal;line-height:2;">
+      <strong>Puck AI</strong><br>
+      21 Flamingo Road North<br>
+      Roslyn, NY 11576<br>
+      United States
+    </p>
+  </section>
+
+  <section id="s13">
+    <h2>13. How Can You Review, Update, or Delete the Data We Collect From You?</h2>
+    <p>You have the right to request access to the personal information we collect from you, details about how we have processed it, correct inaccuracies, or delete your personal information. You may also have the right to withdraw your consent to our processing of your personal information. These rights may be limited in some circumstances by applicable law.</p>
+    <p>To request to review, update, or delete your personal information, please contact us at <a href="mailto:unstuckhelp2026@gmail.com">unstuckhelp2026@gmail.com</a>.</p>
+  </section>
+
+</div>
+
+<footer>
+  <strong>Unstuck</strong> &nbsp;·&nbsp; Puck AI &nbsp;·&nbsp; 21 Flamingo Road North, Roslyn, NY 11576 &nbsp;·&nbsp; <a href="mailto:unstuckhelp2026@gmail.com">unstuckhelp2026@gmail.com</a>
+</footer>
+
+</body>
+</html>
